@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auth-log-anomaly-detector"
+version = "0.1.0"
+description = "Find brute force, password spraying, guessed passwords, odd-hour logins and sudo misuse in sshd, sudo and web logs."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["log-analysis", "intrusion-detection", "ssh", "blue-team", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/auth-log-anomaly-detector"
+
+[project.scripts]
+auth-log-anomaly-detector = "auth_log_anomaly_detector:main"
+
+[tool.setuptools]
+py-modules = ["auth_log_anomaly_detector"]

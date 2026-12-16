@@ -1,0 +1,74 @@
+Dec  7 09:10:01 web01 sshd[4003]: Accepted publickey for alice from 198.51.100.10 port 57105 ssh2: ED25519 SHA256:demo
+Dec  7 09:13:01 web01 sudo[4028]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  7 14:27:11 web01 sshd[4252]: Accepted publickey for bob from 198.51.100.11 port 51274 ssh2: ED25519 SHA256:demo
+Dec  8 09:00:25 web01 sshd[4047]: Accepted publickey for alice from 198.51.100.10 port 58821 ssh2: ED25519 SHA256:demo
+Dec  8 12:00:00 web01 CRON[5420]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 14:35:02 web01 sshd[4256]: Accepted publickey for bob from 198.51.100.11 port 55831 ssh2: ED25519 SHA256:demo
+Dec  9 09:21:14 web01 sshd[4080]: Accepted publickey for alice from 198.51.100.10 port 45902 ssh2: ED25519 SHA256:demo
+Dec  9 09:24:14 web01 sudo[4118]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  9 14:44:51 web01 sshd[4273]: Accepted publickey for bob from 198.51.100.11 port 46932 ssh2: ED25519 SHA256:demo
+Dec  9 22:41:05 web01 sshd[4379]: Failed password for root from 203.0.113.7 port 39666 ssh2
+Dec  9 22:41:09 web01 sshd[4401]: Failed password for root from 203.0.113.7 port 53685 ssh2
+Dec  9 22:41:13 web01 sshd[4411]: Failed password for root from 203.0.113.7 port 57469 ssh2
+Dec  9 22:41:17 web01 sshd[4443]: Failed password for root from 203.0.113.7 port 62996 ssh2
+Dec  9 22:41:21 web01 sshd[4482]: Failed password for root from 203.0.113.7 port 54371 ssh2
+Dec  9 22:41:25 web01 sshd[4517]: Failed password for root from 203.0.113.7 port 61595 ssh2
+Dec  9 22:41:29 web01 sshd[4540]: Failed password for root from 203.0.113.7 port 50970 ssh2
+Dec  9 22:41:33 web01 sshd[4564]: Failed password for root from 203.0.113.7 port 31717 ssh2
+Dec  9 22:41:37 web01 sshd[4577]: Failed password for root from 203.0.113.7 port 33776 ssh2
+Dec  9 22:41:41 web01 sshd[4588]: Failed password for root from 203.0.113.7 port 57638 ssh2
+Dec  9 22:41:45 web01 sshd[4627]: Failed password for root from 203.0.113.7 port 38502 ssh2
+Dec  9 22:41:49 web01 sshd[4632]: Failed password for root from 203.0.113.7 port 63684 ssh2
+Dec  9 22:41:53 web01 sshd[4645]: Failed password for root from 203.0.113.7 port 45248 ssh2
+Dec  9 22:41:57 web01 sshd[4674]: Failed password for root from 203.0.113.7 port 62085 ssh2
+Dec  9 22:42:01 web01 sshd[4695]: Failed password for root from 203.0.113.7 port 44281 ssh2
+Dec  9 22:42:05 web01 sshd[4731]: Failed password for root from 203.0.113.7 port 55922 ssh2
+Dec  9 22:42:09 web01 sshd[4759]: Failed password for root from 203.0.113.7 port 63003 ssh2
+Dec  9 22:42:13 web01 sshd[4794]: Failed password for root from 203.0.113.7 port 59687 ssh2
+Dec  9 22:42:17 web01 sshd[4814]: Failed password for root from 203.0.113.7 port 61612 ssh2
+Dec  9 22:42:21 web01 sshd[4818]: Failed password for root from 203.0.113.7 port 34682 ssh2
+Dec  9 22:42:25 web01 sshd[4851]: Failed password for root from 203.0.113.7 port 53806 ssh2
+Dec  9 22:42:29 web01 sshd[4856]: Failed password for root from 203.0.113.7 port 52779 ssh2
+Dec  9 22:42:33 web01 sshd[4886]: Failed password for root from 203.0.113.7 port 38882 ssh2
+Dec  9 22:42:37 web01 sshd[4899]: Failed password for root from 203.0.113.7 port 61322 ssh2
+Dec  9 22:42:41 web01 sshd[4924]: Failed password for root from 203.0.113.7 port 35693 ssh2
+Dec  9 22:42:45 web01 sshd[4928]: Failed password for root from 203.0.113.7 port 60736 ssh2
+Dec  9 22:42:49 web01 sshd[4949]: Failed password for root from 203.0.113.7 port 48915 ssh2
+Dec  9 22:42:53 web01 sshd[4957]: Failed password for root from 203.0.113.7 port 50367 ssh2
+Dec  9 22:42:57 web01 sshd[4996]: Failed password for root from 203.0.113.7 port 38148 ssh2
+Dec  9 22:43:01 web01 sshd[5015]: Failed password for root from 203.0.113.7 port 42384 ssh2
+Dec  9 22:45:00 web01 sshd[5437]: Received disconnect from 203.0.113.7 port 50000:11: Bye Bye [preauth]
+Dec 10 01:05:27 web01 sshd[5044]: Invalid user admin from 192.0.2.44 port 57164
+Dec 10 01:05:29 web01 sshd[5044]: Failed password for invalid user admin from 192.0.2.44 port 52931 ssh2
+Dec 10 01:10:14 web01 sshd[5047]: Invalid user test from 192.0.2.44 port 63770
+Dec 10 01:10:16 web01 sshd[5047]: Failed password for invalid user test from 192.0.2.44 port 51711 ssh2
+Dec 10 01:15:13 web01 sshd[5079]: Invalid user oracle from 192.0.2.44 port 57799
+Dec 10 01:15:15 web01 sshd[5079]: Failed password for invalid user oracle from 192.0.2.44 port 64227 ssh2
+Dec 10 01:20:23 web01 sshd[5114]: Failed password for deploy from 192.0.2.44 port 39800 ssh2
+Dec 10 01:25:21 web01 sshd[5127]: Failed password for alice from 192.0.2.44 port 42693 ssh2
+Dec 10 01:30:48 web01 sshd[5132]: Failed password for bob from 192.0.2.44 port 63628 ssh2
+Dec 10 01:35:14 web01 sshd[5141]: Failed password for git from 192.0.2.44 port 45501 ssh2
+Dec 10 01:40:43 web01 sshd[5147]: Failed password for ubuntu from 192.0.2.44 port 52119 ssh2
+Dec 10 09:23:02 web01 sshd[4141]: Accepted publickey for alice from 198.51.100.10 port 56726 ssh2: ED25519 SHA256:demo
+Dec 10 14:11:37 web01 sshd[4295]: Accepted publickey for bob from 198.51.100.11 port 49508 ssh2: ED25519 SHA256:demo
+Dec 11 09:08:33 web01 sshd[4152]: Accepted publickey for alice from 198.51.100.10 port 42658 ssh2: ED25519 SHA256:demo
+Dec 11 09:11:33 web01 sudo[4156]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 11 14:07:30 web01 sshd[4300]: Accepted publickey for bob from 198.51.100.11 port 59696 ssh2: ED25519 SHA256:demo
+Dec 11 16:02:09 web01 sudo[5372]:    carol : user NOT in sudoers ; TTY=pts/2 ; PWD=/home/carol ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Dec 12 09:16:33 web01 sshd[4159]: Accepted publickey for alice from 198.51.100.10 port 40933 ssh2: ED25519 SHA256:demo
+Dec 12 14:06:18 web01 sshd[4311]: Accepted publickey for bob from 198.51.100.11 port 56937 ssh2: ED25519 SHA256:demo
+Dec 12 23:50:10 web01 sshd[5165]: Failed password for deploy from 203.0.113.99 port 40692 ssh2
+Dec 12 23:50:30 web01 sshd[5171]: Failed password for deploy from 203.0.113.99 port 33293 ssh2
+Dec 12 23:50:50 web01 sshd[5195]: Failed password for deploy from 203.0.113.99 port 43430 ssh2
+Dec 12 23:51:10 web01 sshd[5224]: Failed password for deploy from 203.0.113.99 port 36786 ssh2
+Dec 12 23:51:30 web01 sshd[5261]: Failed password for deploy from 203.0.113.99 port 62040 ssh2
+Dec 12 23:51:50 web01 sshd[5301]: Failed password for deploy from 203.0.113.99 port 40162 ssh2
+Dec 12 23:52:10 web01 sshd[5322]: Failed password for deploy from 203.0.113.99 port 62057 ssh2
+Dec 12 23:52:40 web01 sshd[5344]: Accepted password for deploy from 203.0.113.99 port 40022 ssh2
+Dec 13 09:16:32 web01 sshd[4195]: Accepted publickey for alice from 198.51.100.10 port 42336 ssh2: ED25519 SHA256:demo
+Dec 13 09:19:32 web01 sudo[4221]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 13 10:20:31 web01 sudo[5412]:     dave : 3 incorrect password attempts ; TTY=pts/3 ; PWD=/srv/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Dec 13 14:11:18 web01 sshd[4323]: Accepted publickey for bob from 198.51.100.11 port 59819 ssh2: ED25519 SHA256:demo
+Dec 14 03:12:44 web01 sshd[4358]: Accepted password for bob from 203.0.113.50 port 51234 ssh2
+Dec 14 03:14:44 web01 sudo[4366]:      bob : TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/bin/bash
+Dec 14 09:21:16 web01 sshd[4239]: Accepted publickey for alice from 198.51.100.10 port 46635 ssh2: ED25519 SHA256:demo
